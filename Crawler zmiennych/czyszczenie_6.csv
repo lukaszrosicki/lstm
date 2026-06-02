@@ -1,0 +1,51 @@
+﻿Grupa ID;Grupa Nazwa;Podgrupa ID;Podgrupa Nazwa;Zmienna ID;Zmienna Nazwa
+G7;Nadrzędna;P2425;Gęstość zaludnienia oraz wskaźniki;1645341;ludność w tysiącach
+G7;Nadrzędna;P2425;Gęstość zaludnienia oraz wskaźniki;1725015;wskaźnik urbanizacji
+G12;Nadrzędna;P2670;Udział bezrobotnych zarejestrowanych w liczbie ludności w wieku produkcyjnym wg płci;79214;ogółem
+G12;Nadrzędna;P2671;Bezrobotni zarejestrowani pozostający bez pracy dłużej niż 1 rok;79228;ogółem w % bezrobotnych ogółem
+G222;Nadrzędna;P1702;Ludność korzystająca z oczyszczalni;362;ogółem
+G223;Nadrzędna;P3432;Składowiska odpadów;154650;czynne składowiska odpadów, na których unieszkodliwiane są odpady komunalne - stan na 31 grudnia
+G423;Nadrzędna;P2621;Dochody ogółem;76037;gminy łącznie z miastami na prawach powiatu - ogółem
+G423;Nadrzędna;P2622;Dochody własne;76043;gminy łącznie z miastami na prawach powiatu - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych
+G423;Nadrzędna;P2622;Dochody własne;76046;gminy łącznie z miastami na prawach powiatu - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych
+G423;Nadrzędna;P2622;Dochody własne;76070;gminy łącznie z miastami na prawach powiatu - razem
+G423;Nadrzędna;P2622;Dochody własne;76077;gminy łącznie z miastami na prawach powiatu - dochody podatkowe - podatek od nieruchomości
+G423;Nadrzędna;P2632;Dochody majątkowe;76381;gminy łącznie z miastami na prawach powiatu - wpływy ze sprzedaży składników majątkowych
+G423;Nadrzędna;P2627;Dochody na 1 mieszkańca;76973;gminy łącznie z miastami na prawach powiatu - ogółem
+G423;Nadrzędna;P2623;Subwencja ogólna;77005;gminy łącznie z miastami na prawach powiatu - razem
+G423;Nadrzędna;P2622;Dochody własne;148531;gminy łącznie z miastami na prawach powiatu - pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76453;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe ogółem
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76462;gminy łącznie z miastami na prawach powiatu - wydatki bieżące jednostek budżetowych ogółem
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76477;gminy łącznie z miastami na prawach powiatu - ogółem
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76480;gminy łącznie z miastami na prawach powiatu - wydatki na obsługę długu (obsługa długu publicznego bez wypłat z tytułu gwarancji i poręczeń)
+G425;Nadrzędna;P2635;Wydatki w Dziale 600 - Transport i łączność;76556;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2636;Wydatki w Dziale 900 - Gospodarka komunalna i ochrona środowiska;76601;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2637;Wydatki w Dziale 700 - Gospodarka mieszkaniowa;76638;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2638;Wydatki w Dziale 801 - Oświata i wychowanie;76694;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2639;Wydatki w Dziale 921 - Kultura i ochrona dziedzictwa narodowego;76786;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2640;Wydatki w Dziale 851- Ochrona zdrowia;76823;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2643;Wydatki w Dziale 750 - Administracja publiczna;76962;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2665;Wydatki w Dziale 754 - Bezpieczeństwo publiczne i ochrona przeciwpożarowa;77282;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3021;Wydatki w Dziale 926 - Kultura fizyczna;273886;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3228;Wydatki w Dziale 853 - Pozostałe zadania w zakresie polityki społecznej;377866;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3289;Wydatki w Dziale 852 - Pomoc społeczna;395188;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2644;Wydatki na 1 mieszkańca;1725023;gminy łącznie z miastami na prawach powiatu - wydatki inwestycyjne
+G7;Nadrzędna;P2427;Udział ludności wg ekonomicznych grup wieku w % ludności ogółem;60565;w wieku poprodukcyjnym
+G7;Nadrzędna;P2427;Udział ludności wg ekonomicznych grup wieku w % ludności ogółem;60566;w wieku produkcyjnym
+G7;Nadrzędna;P2427;Udział ludności wg ekonomicznych grup wieku w % ludności ogółem;60567;w wieku przedprodukcyjnym
+G7;Nadrzędna;P1336;Ludność wg miejsca zamieszkania i płci w podziale na miasto i wieś;60616;ogółem - miejsce zamieszkania - stan na 30 czerwca - ogółem
+G57;Nadrzędna;P2433;Korzystający z instalacji w % ogółu ludności;79127;ogółem - gaz
+G57;Nadrzędna;P2433;Korzystający z instalacji w % ogółu ludności;79130;ogółem - kanalizacja
+G57;Nadrzędna;P2433;Korzystający z instalacji w % ogółu ludności;79133;ogółem - wodociąg
+G6;Nadrzędna;P3589;Powierzchnia gruntów gmin, związków międzygminnych lub metropolitalnych wg prawnych form użytkowania GUGiK;479378;pozostałe grunty zajęte pod drogi gminne
+G7;Nadrzędna;P3814;Mediana wieku ludności według płci;746289;ogółem
+G423;Nadrzędna;P2816;Dochody uzyskane w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152538;gminy łącznie z miastami na prawach powiatu - Dział 600 - Transport i łączność
+G423;Nadrzędna;P2816;Dochody uzyskane w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152541;gminy łącznie z miastami na prawach powiatu - Dział 700 - Gospodarka mieszkaniowa
+G425;Nadrzędna;P2819;Wydatki poniesione w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152583;gminy łącznie z miastami na prawach powiatu - Dział 010 - Rolnictwo i łowiectwo
+G425;Nadrzędna;P2819;Wydatki poniesione w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152592;gminy łącznie z miastami na prawach powiatu - Dział 600 - Transport i łączność
+G425;Nadrzędna;P2819;Wydatki poniesione w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152595;gminy łącznie z miastami na prawach powiatu - Dział 700 - Gospodarka mieszkaniowa
+G425;Nadrzędna;P2819;Wydatki poniesione w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152602;gminy łącznie z miastami na prawach powiatu - Dział 750 - Administracja publiczna
+G425;Nadrzędna;P2819;Wydatki poniesione w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152605;gminy łącznie z miastami na prawach powiatu - Dział 754 - Bezpieczeństwo publiczne i ochrona przeciwpożarowa
+G425;Nadrzędna;P2819;Wydatki poniesione w rozdziałach ***78 - Usuwanie skutków klęsk żywiołowych w wybranych działach;152623;gminy łącznie z miastami na prawach powiatu - Dział 900 - Gospodarka komunalna i ochrona środowiska
+G630;Nadrzędna;P1734;Postępowania eksmisyjne i eksmisje z lokali mieszkalnych w zasobach gminnych;10094;toczące się w sądzie postępowania eksmisyjne - ogółem
+G630;Nadrzędna;P1734;Postępowania eksmisyjne i eksmisje z lokali mieszkalnych w zasobach gminnych;10095;toczące się w sądzie postępowania eksmisyjne - z powodu zaległości w opłatach za mieszkanie

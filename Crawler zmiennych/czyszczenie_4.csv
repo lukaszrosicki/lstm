@@ -1,0 +1,55 @@
+﻿Grupa ID;Grupa Nazwa;Podgrupa ID;Podgrupa Nazwa;Zmienna ID;Zmienna Nazwa
+G12;Nadrzędna;P2670;Udział bezrobotnych zarejestrowanych w liczbie ludności w wieku produkcyjnym wg płci;79214;ogółem
+G12;Nadrzędna;P2671;Bezrobotni zarejestrowani pozostający bez pracy dłużej niż 1 rok;79228;ogółem w % bezrobotnych ogółem
+G12;Nadrzędna;P4007;Wydatki Funduszu Pracy w ciągu roku wg typu;1617043;wydatki ogółem
+G12;Nadrzędna;P4334;Zarejestrowani bezrobotni na 1 ofertę pracy;1702029;zarejestrowani bezrobotni na 1 ofertę pracy
+G222;Nadrzędna;P2398;Ludność korzystająca z oczyszczalni ścieków w % ogólnej liczby ludności;60309;ogółem
+G223;Nadrzędna;P3432;Odsetek ludności objętej zbiórką odpadów komunalnych;450550;odsetek ludności objętej zbiórką odpadów komunalnych
+G403;Nadrzędna;P4610;Mediana wynagrodzeń miesięcznych brutto według badania Rozkład wynagrodzeń w gospodarce narodowej;1750171;czerwiec - wg miejsca zamieszkania - ogółem
+G403;Nadrzędna;P4610;Mediana wynagrodzeń miesięcznych brutto według badania Rozkład wynagrodzeń w gospodarce narodowej;1750174;czerwiec - wg siedziby podmiotu - ogółem
+G403;Nadrzędna;P2497;Przeciętne miesięczne wynagrodzenia brutto;64428;ogółem
+G403;Nadrzędna;P2497;Przeciętne miesięczne wynagrodzenia brutto;64429;przeciętne miesięczne wynagrodzenia brutto w relacji do średniej krajowej (Polska=100)
+G423;Nadrzędna;P2621;Dochody ogółem;76037;gminy łącznie z miastami na prawach powiatu - ogółem
+G423;Nadrzędna;P2622;Dochody własne;76043;gminy łącznie z miastami na prawach powiatu - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych
+G423;Nadrzędna;P2622;Dochody własne;76046;gminy łącznie z miastami na prawach powiatu - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych
+G423;Nadrzędna;P2622;Dochody własne;76070;gminy łącznie z miastami na prawach powiatu - razem
+G423;Nadrzędna;P2622;Dochody własne;76077;gminy łącznie z miastami na prawach powiatu - dochody podatkowe - podatek od nieruchomości
+G423;Nadrzędna;P2632;Dochody majątkowe;76381;gminy łącznie z miastami na prawach powiatu - wpływy ze sprzedaży składników majątkowych
+G423;Nadrzędna;P2627;Dochody na 1 mieszkańca;76973;gminy łącznie z miastami na prawach powiatu - ogółem
+G423;Nadrzędna;P2623;Subwencja ogólna;77005;gminy łącznie z miastami na prawach powiatu - razem
+G423;Nadrzędna;P2622;Dochody własne;148531;gminy łącznie z miastami na prawach powiatu - pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76453;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe ogółem
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76462;gminy łącznie z miastami na prawach powiatu - wydatki bieżące jednostek budżetowych ogółem
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76477;gminy łącznie z miastami na prawach powiatu - ogółem
+G425;Nadrzędna;P2633;Wydatki z budżetu ogółem;76480;gminy łącznie z miastami na prawach powiatu - wydatki na obsługę długu (obsługa długu publicznego bez wypłat z tytułu gwarancji i poręczeń)
+G425;Nadrzędna;P2635;Wydatki w Dziale 600 - Transport i łączność;76556;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2636;Wydatki w Dziale 900 - Gospodarka komunalna i ochrona środowiska;76601;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2637;Wydatki w Dziale 700 - Gospodarka mieszkaniowa;76638;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2638;Wydatki w Dziale 801 - Oświata i wychowanie;76694;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2639;Wydatki w Dziale 921 - Kultura i ochrona dziedzictwa narodowego;76786;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2640;Wydatki w Dziale 851- Ochrona zdrowia;76823;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2643;Wydatki w Dziale 750 - Administracja publiczna;76962;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2665;Wydatki w Dziale 754 - Bezpieczeństwo publiczne i ochrona przeciwpożarowa;77282;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3021;Wydatki w Dziale 926 - Kultura fizyczna;273886;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3228;Wydatki w Dziale 853 - Pozostałe zadania w zakresie polityki społecznej;377866;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3289;Wydatki w Dziale 852 - Pomoc społeczna;395188;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P3758;Wydatki w Dziale 855 - Rodzina;568001;gminy łącznie z miastami na prawach powiatu - wydatki majątkowe inwestycyjne
+G425;Nadrzędna;P2644;Wydatki na 1 mieszkańca;1725023;gminy łącznie z miastami na prawach powiatu - wydatki inwestycyjne
+G481;Nadrzędna;P4280;Pracujący w gospodarce narodowej wg płci i miejsca zamieszkania (dane miesięczne);1650726;grudzień - pracujący - ogółem
+G481;Nadrzędna;P4455;Pracujący w gospodarce narodowej wg sektorów własności, płci i miejsca zamieszkania (dane miesięczne);1729024;czerwiec - sektor publiczny - ogółem
+G481;Nadrzędna;P4455;Pracujący w gospodarce narodowej wg sektorów własności, płci i miejsca zamieszkania (dane miesięczne);1729027;czerwiec - sektor prywatny - ogółem
+G481;Nadrzędna;P4459;Pracujący w gospodarce narodowej - wskaźniki;1734647;pracujący w gospodarce narodowej (wg miejsca zamieszkania) na 1000 ludności
+G481;Nadrzędna;P4509;Pracujący w gospodarce narodowej wg sektorów ekonomicznych i miejsca zamieszkania;1735399;ogółem
+G481;Nadrzędna;P4509;Pracujący w gospodarce narodowej wg sektorów ekonomicznych i miejsca zamieszkania;1735401;sektor przemysłowy
+G481;Nadrzędna;P4509;Pracujący w gospodarce narodowej wg sektorów ekonomicznych i miejsca zamieszkania;1735402;sektor usługowy
+G7;Nadrzędna;P2427;Udział ludności wg ekonomicznych grup wieku w % ludności ogółem;60565;w wieku poprodukcyjnym
+G7;Nadrzędna;P2427;Udział ludności wg ekonomicznych grup wieku w % ludności ogółem;60566;w wieku produkcyjnym
+G7;Nadrzędna;P2427;Udział ludności wg ekonomicznych grup wieku w % ludności ogółem;60567;w wieku przedprodukcyjnym
+G7;Nadrzędna;P1336;Ludność wg miejsca zamieszkania i płci w podziale na miasto i wieś;60616;ogółem - miejsce zamieszkania - stan na 30 czerwca - ogółem
+G57;Nadrzędna;P2433;Korzystający z instalacji w % ogółu ludności;79127;ogółem - gaz
+G57;Nadrzędna;P2433;Korzystający z instalacji w % ogółu ludności;79130;ogółem - kanalizacja
+G57;Nadrzędna;P2433;Korzystający z instalacji w % ogółu ludności;79133;ogółem - wodociąg
+G6;Nadrzędna;P3589;Powierzchnia gruntów gmin, związków międzygminnych lub metropolitalnych wg prawnych form użytkowania GUGiK;479378;pozostałe grunty zajęte pod drogi gminne
+G7;Nadrzędna;P3814;Mediana wieku ludności według płci;746289;ogółem
+G656;Nadrzędna;P4419;Nowe budynki na 1000 ludności;1725581;liczba nowych budynków mieszkalnych oddanych do użytkowania na 1000 ludności
+G656;Nadrzędna;P4419;Nowe budynki na 1000 ludności;1725584;liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności
